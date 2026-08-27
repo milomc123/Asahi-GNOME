@@ -1,7 +1,7 @@
 diff --git a/src/core/constraints.c b/src/core/constraints.c
 --- a/src/core/constraints.c
 +++ b/src/core/constraints.c
-@@ -1417,6 +1417,15 @@ constrain_fullscreen (MetaWindow         *window,
+@@ -1463,6 +1463,15 @@ constrain_fullscreen (MetaWindow         *window,
  
    monitor = info->entire_monitor;
  
@@ -14,6 +14,6 @@ diff --git a/src/core/constraints.c b/src/core/constraints.c
 +      monitor.height -= notch_padding_height;
 +    }
 +
- #ifdef HAVE_X11_CLIENT
+ #ifdef HAVE_XWAYLAND
    if (window->client_type == META_WINDOW_CLIENT_TYPE_X11)
      {
